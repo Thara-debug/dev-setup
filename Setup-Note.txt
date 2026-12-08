@@ -1,0 +1,9 @@
+Activity 1 – C/C++ Development Environment Setup
+
+1. Installed and configured Visual Studio Code for C programming.
+2. Verified the Microsoft C/C++ extension.
+3. Used the existing MSYS2 GCC compiler (version 15.2.0).
+4. Verified GCC and G++ using their version commands.
+5. Initially, compilation failed because I had not saved the hello.c file.
+6. Resolved the issue by saving the source file and compiling it again.
+7. Successfully executed the Hello World program.
