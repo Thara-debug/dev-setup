@@ -1,1 +1,7 @@
 Hello World!
+## Collaboration Log
+
+- **Pairing Partner:** [Thanushree A]
+- **GitHub Username:** [Thanushree-debug]
+- **What We Built:** Collaboratively developed a `greet()` function in C that greets a person by name.
+- **What I Learned:** Learned how GitLens blame annotations help track code authorship and commit history.
